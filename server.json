@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gategoat/gategoat",
+  "title": "GateGoat",
+  "description": "Human acceptance tests from your coding agent. A person checks your preview, results come back.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gategoat.com",
+  "repository": {
+    "url": "https://github.com/CapmeDigital/gategoat-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gategoat.com/api/mcp"
+    }
+  ]
+}

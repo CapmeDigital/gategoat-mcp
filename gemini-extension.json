@@ -1,0 +1,11 @@
+{
+  "name": "gategoat",
+  "version": "1.0.0",
+  "description": "Ask a person to test your preview build and get pass or fail per step back in Gemini CLI.",
+  "mcpServers": {
+    "gategoat": {
+      "httpUrl": "https://gategoat.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
