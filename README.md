@@ -26,6 +26,7 @@ https://gategoat.com/api/mcp
 [![Install in Cursor](https://img.shields.io/badge/Cursor-Install_MCP-000000?style=flat-square&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=gategoat&config=eyJ1cmwiOiJodHRwczovL2dhdGVnb2F0LmNvbS9hcGkvbWNwIn0=)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_MCP-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=gategoat&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fgategoat.com%2Fapi%2Fmcp%22%7D)
 [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_MCP-24bfa5?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=gategoat&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fgategoat.com%2Fapi%2Fmcp%22%7D)
+[![GateGoat MCP connector](https://glama.ai/mcp/connectors/com.gategoat/gategoat/badges/score.svg)](https://glama.ai/mcp/connectors/com.gategoat/gategoat)
 
 ### Claude (web, desktop, mobile)
 
