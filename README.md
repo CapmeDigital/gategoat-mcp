@@ -81,9 +81,26 @@ gemini mcp add --transport http gategoat https://gategoat.com/api/mcp
 
 Open **Plugins**, choose **+** and then **Add custom MCP server**. Paste `https://gategoat.com/api/mcp`, set authentication to **OAuth**, choose **Create as a plugin** and install it.
 
+### Cline
+
+Open the MCP Servers panel, choose **Remote Servers**, name it `gategoat` and paste `https://gategoat.com/api/mcp`. Or add it to `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "gategoat": {
+      "type": "streamableHttp",
+      "url": "https://gategoat.com/api/mcp"
+    }
+  }
+}
+```
+
+Cline opens the GateGoat sign-in in your browser on first use.
+
 ### Other clients
 
-Any MCP client with OAuth support should work with the same URL, including Windsurf and Cline. If sign-in fails, write to hello@gategoat.com.
+Any MCP client with OAuth support should work with the same URL, including Windsurf. If sign-in fails, write to hello@gategoat.com.
 
 ## First run
 
