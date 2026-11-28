@@ -103,7 +103,7 @@ Any MCP client with OAuth support should work with the same URL, including Winds
 
 ## Plans
 
-Free: 25 new runs per month, retests free, 14-day history, one developer. Team adds teammates, a dashboard, tester emails and private results. See [pricing](https://gategoat.com/#pricing).
+Free: a monthly run allowance for one developer, retests included. Team adds teammates, a dashboard, tester emails and private results. Current limits and prices are on the [pricing page](https://gategoat.com/pricing).
 
 ## Security and privacy
 
