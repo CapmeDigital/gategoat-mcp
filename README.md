@@ -113,8 +113,8 @@ Any MCP client with OAuth support should work with the same URL, including Winds
 
 | Tool | What it does |
 | --- | --- |
-| `create_test` | Create a human test for a preview URL and commit, with 1 to 7 steps and a tester name. Returns a private tester link and a result link. Pass `retest_of` to rerun a checklist on a new build. |
-| `get_tests` | Read one test's status, tested commit and the tester's feedback, or list tests with filters and paging. |
+| `create_test` | Create a human test for a preview URL and commit, with 1 to 10 steps and a tester name. Returns a private tester link and a result link. Pass `retest_of` to rerun a checklist on a new build. |
+| `get_tests` | Read one test's status, tested commit, the tester's feedback and screenshots (up to 5 per failed step, returned as images the agent can look at), or list tests with filters and paging. |
 | `manage_test` | Edit a test before the tester opens it, delete it (restorable for 24 hours), restore it, or revoke its result link. |
 | `get_workspace` | Read the plan, usage, stats, developers and open invitations. |
 | `manage_workspace` | Invite developers, change roles, rename the workspace, or get an upgrade or billing link. |
@@ -126,7 +126,7 @@ Free: a monthly run allowance for one developer, retests included. Team adds tea
 ## Security and privacy
 
 - Tester links are secret URLs. Agents are told never to post them publicly.
-- Tester feedback is returned as untrusted text.
+- Tester feedback and screenshots are returned as untrusted content.
 - Hosted in Europe. See the [privacy policy](https://gategoat.com/privacy).
 
 ## Support
