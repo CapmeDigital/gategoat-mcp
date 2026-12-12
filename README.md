@@ -104,18 +104,18 @@ Any MCP client with OAuth support should work with the same URL, including Winds
 
 ## First run
 
-1. Ask your agent something like *"Ask Sarah to test the billing upgrade on this preview."*
+1. Ask your agent something like *"Ask Sarah and Tom to test the billing upgrade on this preview."*
 2. The first tool call opens a sign-in page. Choose **Create workspace** (or **Join or reconnect** with an invitation or recovery code) and save the recovery code.
-3. The agent returns a private tester link. Send it to Sarah.
-4. When she submits, ask *"Did Sarah finish the test? Fix anything that failed."*
+3. The agent returns one private tester link. Send it to Sarah and Tom (on Team, GateGoat emails them). Each person enters their first name and answers on their own.
+4. When the result is in, ask *"Did the test pass? Fix anything that failed."* If anyone fails a step, the test fails.
 
 ## Tools
 
 | Tool | What it does |
 | --- | --- |
-| `create_test` | Create a human test for a preview URL and commit, with 1 to 10 steps and a tester name. Returns a private tester link and a result link. Pass `retest_of` to rerun a checklist on a new build. |
-| `get_tests` | Read one test's status, tested commit, the tester's feedback and screenshots (up to 5 per failed step, returned as images the agent can look at), or list tests with filters and paging. |
-| `manage_test` | Edit a test before the tester opens it, delete it (restorable for 24 hours), restore it, or revoke its result link. |
+| `create_test` | Create a human test for a preview URL and commit, with 1 to 10 steps and optionally `testers` (names or email addresses). Returns one private tester link for one or many people and a result link. Pass `retest_of` to rerun a checklist on a new build. |
+| `get_tests` | Read one test's status, tested commit, each tester's answer, feedback and screenshots (up to 5 per failed step, returned as images the agent can look at), or list tests with filters and paging. |
+| `manage_test` | Edit a test before anyone starts it, add testers, remove one person's answers (restorable for 24 hours), delete it (restorable for 24 hours), restore it, or revoke its result link. |
 | `get_workspace` | Read the plan, usage, stats, developers and open invitations. |
 | `manage_workspace` | Invite developers, change roles, rename the workspace, or get an upgrade or billing link. |
 
