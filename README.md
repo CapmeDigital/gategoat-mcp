@@ -98,9 +98,53 @@ Open the MCP Servers panel, choose **Remote Servers**, name it `gategoat` and pa
 
 Cline opens the GateGoat sign-in in your browser on first use.
 
+### Zed
+
+Add GateGoat under `context_servers` in your Zed settings:
+
+```json
+"context_servers": {
+  "gategoat": {
+    "url": "https://gategoat.com/api/mcp"
+  }
+}
+```
+
+Zed opens the GateGoat sign-in in your browser on first use.
+
+### Antigravity
+
+Add GateGoat to `~/.gemini/config/mcp_config.json` (or `.agents/mcp_config.json` in a workspace):
+
+```json
+{
+  "mcpServers": {
+    "gategoat": {
+      "serverUrl": "https://gategoat.com/api/mcp"
+    }
+  }
+}
+```
+
+Then choose **Authenticate** on the server in Customizations (app) or under `/mcp` (CLI).
+
+### JetBrains (Junie)
+
+Add GateGoat to `~/.junie/mcp/mcp.json` (or `.junie/mcp/mcp.json` in a project):
+
+```json
+{
+  "mcpServers": {
+    "gategoat": {
+      "url": "https://gategoat.com/api/mcp"
+    }
+  }
+}
+```
+
 ### Other clients
 
-Any MCP client with OAuth support should work with the same URL, including Windsurf. If sign-in fails, write to hello@gategoat.com.
+Any MCP client with OAuth support should work with the same URL, including Windsurf, Copilot CLI, Kiro and Goose. The sign-in page shows which app is asking. If sign-in fails, use **Send this error to GateGoat** on the error page or write to hello@gategoat.com.
 
 ## First run
 
