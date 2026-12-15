@@ -113,7 +113,7 @@ Any MCP client with OAuth support should work with the same URL, including Winds
 
 | Tool | What it does |
 | --- | --- |
-| `create_test` | Create a human test for a preview URL and commit, with 1 to 10 steps and optionally `testers` (names or email addresses). Returns one private tester link for one or many people and a result link. Pass `retest_of` to rerun a checklist on a new build. |
+| `create_test` | Create a human test for a preview URL and commit, with 1 to 10 steps, the steps' `language` (ISO 639-1 code such as `en` or `de`; the tester page is German for `de`, English otherwise) and optionally `testers` (names or email addresses). Returns one private tester link for one or many people and a result link. Pass `retest_of` to rerun a checklist on a new build. |
 | `get_tests` | Read one test's status, tested commit, each tester's answer, feedback and screenshots (up to 5 per failed step, returned as images the agent can look at), or list tests with filters and paging. |
 | `manage_test` | Edit a test before anyone starts it, add testers, remove one person's answers (restorable for 24 hours), delete it (restorable for 24 hours), restore it, or revoke its result link. |
 | `get_workspace` | Read the plan, usage, stats, developers and open invitations. |
